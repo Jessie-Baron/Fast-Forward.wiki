@@ -5,14 +5,16 @@ Fast-Forward, a social media app, is a website for content-creators to share and
 * Logged in users can edit and delete their own posts.
 * All users can view other users' posts.
 
+## Comments
+* Logged in users can comment on other users Fast-Forwards.
+* Logged in users can edit and delete their own comments.
+* Logged in users can view comments posted by other creators
+
 ## Followers
 * Logged in users can follow other users.
 * Users can have followers.
 * Users can unfollow other users that they are following.
 
-## Comments
-* Logged in users can comment on other users Fast-Forwards.
-* Logged in users can edit and delete their own comments.
 
 ## Likes
 * Logged in users can like other users Fast-Forwards and comments on Fast-Forwards
