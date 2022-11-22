@@ -52,18 +52,23 @@
   * When I'm on my profile page (@username):
     * I can click "Delete" to permanently delete a Fast-Forward I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
-## Followers
-### Add Followers
-* As a logged in user, I want to be able to add new followers and have other creators follow me.
-  * When I'm on the / page or the page of a creator (/@username):
-    * I can click a button to follow that creator.
-      * So that I can see that creators content in my follower feed.
-### Viewing followers
-* When I'm on the / page:
-  * I can view a feed of recent or high-performing followers Fast-Forwards that I can scroll.
-    * So that I can view and interact with the content of other content-creators that I follow.
-### Deleting Followers
-* As a logged in user, I want to be able to delete my followers by clicking an unfollow button associated with the follower on the follower's profile page.
-  * When I'm on a content-creators profile page that I follow (@username):
-    * I can click an icon with a check mark that will highlight "unfollow" when I hover over it to unfollow that creator.
-      * I can always click the follow button again to refollow this creator.
+## Comments
+### Add Comments
+* As a logged in user, I want to be able to add comments to posts and have other creators see those comments.
+  * When I'm on the /fast-forward/:id page of a Fast-Forward:
+    * I can click a button to add a comment.
+      * So that I can post a comment to that creator's Fast-Forward.
+### Viewing Comments
+* When I'm on the /fast-forward/:id page:
+  * I can view a feed of comments posted to the creator's Fast-Forward that I can scroll.
+    * So that I can view and interact with the content of other content-creators.
+### Edit Comments
+* As a logged in user, I want to be able to edit comments on fast-Forward posts.
+  * When I'm on the /fast-forward/:id page:
+    * I can click a button to edit a comment that is mine.
+      * So that I can fix any errors in my comment.
+### Deleting Comments
+* As a logged in user, I want to be able to delete my comments on a creator's Fast-Forward.
+  * When I'm on a content-creators post:
+    * I can click an icon under my comments that will allow. my to delete that comment.
+      * so that I can remove any unwanted comments from creator's posts.
