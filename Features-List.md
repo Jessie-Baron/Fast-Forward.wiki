@@ -21,9 +21,9 @@ Fast-Forward, a social media app, is a website for content-creators to share and
 * Users can only like a comment or post once
 * Users can unlike comments and posts
 
-## AWS Implementation (Bonus)
+## AWS Implementation
 * Users can upload Fast-Forwards and user pictures using videos from their computers.
 
-## Search Bar (Bonus)
+## Search Bar
 * Users can search the site for other users or posts
 
